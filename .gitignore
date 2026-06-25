@@ -1,0 +1,21 @@
+# секреты
+.env
+config.py
+
+# виртуальное окружение
+venv/
+.venv/
+
+# Python мусор
+__pycache__/
+*.pyc
+*.pyo
+
+# база данных
+*.db
+
+# PyCharm
+.idea/
+
+# логи
+*.log
